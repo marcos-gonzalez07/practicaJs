@@ -2,6 +2,7 @@
 
 const filas = parseInt(prompt(`ingresa la cantidad de fias`));
 const columnas = parseInt(prompt(`ingresa la cantidad de columnas`));
+let total = filas * columnas
 
 document.writeln(`  <table class="table table-striped-columns">
         <tbody>`);
@@ -10,7 +11,7 @@ for(let indiceFila = 1; indiceFila <= filas; indiceFila++){
     document.writeln(` <tr>
 `);
     for(let indiceColumna = 1 ; indiceColumna <= columnas; indiceColumna++){
-        document.writeln(`  <td>1</td>`);
+        document.writeln(`  <td>${total--}</td>`);
     }
     
     document.writeln(` </tr>`);
